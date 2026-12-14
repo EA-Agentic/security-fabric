@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/security-fabric/assets/hero.svg" alt="Security Fabric — Trust enforced at every boundary." width="100%" />
+<img src="assets/hero.svg" alt="Security Fabric — Trust enforced at every boundary." width="100%" />
 
 [EA Agentic Platform](https://github.com/EA-Agentic/platform) · [Architecture](#architecture) · [Roadmap](#roadmap) · [Contributing](#contributing-and-collaboration)
 
@@ -24,7 +24,7 @@ Fragmented systems can obscure ownership, provenance, lifecycle and authority. P
 
 ## Architecture
 
-<img src="https://raw.githubusercontent.com/ehsanasadi72/agentic-company/6a6db900e01502752e44572762f61c670ce2c71f/docs/plan/ecosystem/readmes/security-fabric/assets/architecture.svg" alt="Security Fabric conceptual architecture" width="100%" />
+<img src="assets/architecture.svg" alt="Security Fabric conceptual architecture" width="100%" />
 
 Policy Control Plane is one subsystem, not the whole product. Deterministic PEPs enforce policy at action boundaries; model/Agent decisions cannot confer authority. Native deny and required deterministic checks prevail. Reject stale, forged, unknown or missing decisions; redaction and separation of duties; authorized lab evaluation only.
 
