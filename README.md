@@ -16,7 +16,7 @@ A policy decision can narrow access. It cannot restore a revoked native grant. I
 
 ## Architecture
 
-<img src="assets/map.svg" alt="Access check · In application · Identity · Who is calling? · Native grant · Allowed here? · Policy decision · Which revision? · Audit record · What happened?" width="100%" />
+<img src="assets/map.svg" alt="The proposed service returns a policy verdict. The app also checks the current grant and enforces both checks before calling a tool." width="100%" />
 
 ### Where is access enforced?
 
@@ -59,4 +59,4 @@ Propose a permission change that a second application should enforce the same wa
 
 [EA Agentic](https://github.com/EA-Agentic) · [Integration contracts](https://github.com/EA-Agentic/company/blob/develop/docs/plan/ecosystem/INTEGRATION_CONTRACTS.md) · [Earlier overview](https://github.com/EA-Agentic/company/blob/451bb4567b1882a1f7cbc7028f487287c6e0c92b/docs/plan/ecosystem/readmes/security-fabric/README.md)
 
-Canonical documentation source: [f4119af12fe0](https://github.com/EA-Agentic/company/tree/f4119af12fe024ec48886a6790f63cad65635052/docs/plan/ecosystem/readmes/security-fabric).
+Canonical documentation source: [7618e4e565f1](https://github.com/EA-Agentic/company/tree/7618e4e565f1768dae7504115897793375c7948c/docs/plan/ecosystem/readmes/security-fabric).
